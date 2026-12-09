@@ -1,4 +1,4 @@
 # Tahmidul Islam
-## Ph.D Candidate, Department of Statistics, University of South Carolina
+## Senior Statistician
 
 ### Website link: https://tahmid-usc.github.io
