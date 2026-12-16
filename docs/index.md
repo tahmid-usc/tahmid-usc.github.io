@@ -4,6 +4,6 @@ The randomness of this world excites me. I love how statistics extracts knowledg
 
 Clinical trial design, Bayesian clinical trial, Functional data, Gaussian process, Machine learning, Longitudinal data, Bayesian method, Biostatistics.
 
-###  [Curriculum Vitae](CV.pdf)
+###  [Curriculum Vitae](Tahmid_s_Resume_2026.pdf)
 
 ![photo](images/headshot.jpg)
